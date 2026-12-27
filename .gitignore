@@ -1,0 +1,8 @@
+# Dados pessoais e arquivos locais — não versionar
+Backup*.json
+backup*.json
+*.xlsx
+*.xls
+*.csv
+*.env
+.env*
